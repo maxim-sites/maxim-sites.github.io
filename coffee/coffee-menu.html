@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ровно восемь — демонстрационный сайт городской кофейни.">
+<title>Меню — Ровно восемь</title>
+<link rel="stylesheet" href="coffee.css">
+</head>
+<body>
+  <header class="header-shell">
+    <div class="bar wrap">
+      <a class="brand" href="index.html">Ровно восемь</a>
+      <nav aria-label="Разделы сайта"><a href="coffee-menu.html" aria-current="page">Меню</a><a href="coffee-breakfast.html">Завтраки</a><a href="coffee-about.html">О кофейне</a><a href="coffee-visit.html">Как найти</a></nav>
+      <span class="hours">Ежедневно · 08:00–20:00</span>
+    </div>
+  </header>
+  <main>
+    <section class="menu wrap" id="menu">
+      <h1>Меню</h1>
+      <p class="section-intro">Кофе, завтраки, выпечка и десерты. Капучино и флэт уайт можно приготовить на овсяном молоке.</p>
+      <label class="menu-search" hidden>Поиск по меню <input id="menu-search" type="search" placeholder="Например, сырники"></label>
+      <p class="search-result" id="search-result" role="status" hidden></p>
+      <nav class="menu-categories" aria-label="Категории меню">
+        <a href="#coffee-menu">Кофе</a><a href="#drinks-menu">Напитки</a><a href="#breakfast-menu">Завтраки</a><a href="#pastry-menu">Выпечка</a><a href="#dessert-menu">Десерты</a>
+      </nav>
+      <div class="menu-grid">
+        <div id="coffee-menu"><h3>Кофе</h3><dl>
+          <div class="menu-item"><dt><img class="menu-thumb" src="espresso.jpg" width="64" height="64" alt="" loading="lazy"><span>Двойной эспрессо<small>40 мл</small></span></dt><dd>160 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="black-coffee.jpg" width="64" height="64" alt="" loading="lazy"><span>Фильтр-кофе<small>250 мл</small></span></dt><dd>190 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="cappuccino.jpg" width="64" height="64" alt="" loading="lazy"><span>Капучино<small>250 мл</small></span></dt><dd>240 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="flat-white.jpg" width="64" height="64" alt="" loading="lazy"><span>Флэт уайт<small>180 мл</small></span></dt><dd>270 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="vanilla-raf.jpg" width="64" height="64" alt="" loading="lazy"><span>Раф с ванилью<small>300 мл</small></span></dt><dd>320 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="americano.jpg" width="64" height="64" alt="" loading="lazy"><span>Американо<small>220 мл</small></span></dt><dd>180 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="hot-latte.jpg" width="64" height="64" alt="" loading="lazy"><span>Латте<small>300 мл</small></span></dt><dd>270 ₽</dd></div>
+        </dl></div>
+        <div id="drinks-menu"><h3>Холодные и без кофе</h3><dl>
+          <div class="menu-item"><dt><img class="menu-thumb" src="espresso-tonic.jpg" width="64" height="64" alt="" loading="lazy"><span>Эспрессо-тоник<small>300 мл</small></span></dt><dd>310 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="iced-latte.jpg" width="64" height="64" alt="" loading="lazy"><span>Холодный латте<small>350 мл</small></span></dt><dd>290 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="cocoa.jpg" width="64" height="64" alt="" loading="lazy"><span>Какао<small>250 мл</small></span></dt><dd>250 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="sea-buckthorn-tea.jpg" width="64" height="64" alt="" loading="lazy"><span>Чай с облепихой<small>400 мл</small></span></dt><dd>280 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="lemonade.jpg" width="64" height="64" alt="" loading="lazy"><span>Лимонад с лимоном и мятой<small>350 мл</small></span></dt><dd>270 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="matcha.jpg" width="64" height="64" alt="" loading="lazy"><span>Матча-латте<small>300 мл · зелёный чай и молоко</small></span></dt><dd>330 ₽</dd></div>
+        </dl></div>
+        <div id="breakfast-menu"><h3>Завтраки · 08:00–14:00</h3><dl>
+          <div class="menu-item"><dt><img class="menu-thumb" src="breakfast.jpg" width="64" height="64" alt="" loading="lazy"><span>Круассан с яйцом и сыром<small>Листья салата, горчичный соус</small></span></dt><dd>390 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="syrniki.jpg" width="64" height="64" alt="" loading="lazy"><span>Сырники<small>Сметана и ягодное варенье</small></span></dt><dd>370 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="oatmeal.jpg" width="64" height="64" alt="" loading="lazy"><span>Овсянка с печёным яблоком<small>Корица, орехи и мёд</small></span></dt><dd>290 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="granola.jpg" width="64" height="64" alt="" loading="lazy"><span>Гранола с йогуртом<small>Ягоды и мёд</small></span></dt><dd>320 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="avocado-toast.jpg" width="64" height="64" alt="" loading="lazy"><span>Тост с авокадо и яйцом<small>Хлеб на закваске и зелень</small></span></dt><dd>430 ₽</dd></div>
+        </dl></div>
+        <div id="pastry-menu"><h3>Выпечка</h3><dl>
+          <div class="menu-item"><dt><img class="menu-thumb" src="pastries.jpg" width="64" height="64" alt="" loading="lazy"><span>Круассан с маслом</span></dt><dd>190 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="almond-croissant.jpg" width="64" height="64" alt="" loading="lazy"><span>Круассан с миндалём</span></dt><dd>260 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="cinnamon-roll.jpg" width="64" height="64" alt="" loading="lazy"><span>Булочка с корицей</span></dt><dd>230 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="cookies.jpg" width="64" height="64" alt="" loading="lazy"><span>Шоколадное печенье</span></dt><dd>180 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="ham-croissant.jpg" width="64" height="64" alt="" loading="lazy"><span>Круассан с ветчиной и сыром<small>Горячий сэндвич на круассане</small></span></dt><dd>360 ₽</dd></div>
+        </dl></div>
+        <div id="dessert-menu"><h3>Десерты</h3><dl>
+          <div class="menu-item"><dt><img class="menu-thumb" src="cheesecake.jpg" width="64" height="64" alt="" loading="lazy"><span>Ванильный чизкейк<small>Сливочный сыр и песочная основа</small></span></dt><dd>340 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="brownie.jpg" width="64" height="64" alt="" loading="lazy"><span>Шоколадный брауни<small>Тёмный шоколад</small></span></dt><dd>270 ₽</dd></div>
+          <div class="menu-item"><dt><img class="menu-thumb" src="affogato.jpg" width="64" height="64" alt="" loading="lazy"><span>Аффогато<small>Ванильное мороженое и двойной эспрессо</small></span></dt><dd>310 ₽</dd></div>
+        </dl></div>
+      </div>
+      <aside class="bake" aria-labelledby="bake-title">
+        <div><h2 id="bake-title">Из печи</h2><p>К открытию на витрине уже есть классические и миндальные круассаны. Если хочется чего-то поплотнее, бери булочку с корицей к фильтру.</p></div>
+        <img src="pastries.jpg" alt="Свежие круассаны на противне" loading="lazy">
+      </aside>
+      <details class="menu-photo-credits"><summary>Источники фотографий блюд</summary><p><a href="https://www.pexels.com/photo/12821519/">Фильтр-кофе</a>, <a href="https://www.pexels.com/photo/25409639/">Лимонад с лимоном и мятой</a>, <a href="https://www.pexels.com/photo/10254479/">Сырники</a>, <a href="https://www.pexels.com/photo/4382900/">Овсянка с печёным яблоком</a>, <a href="https://www.pexels.com/photo/5726600/">Круассан с миндалём</a>, <a href="https://www.pexels.com/photo/19441252/">Булочка с корицей</a>, <a href="https://www.pexels.com/photo/38931533/">Шоколадное печенье</a>, <a href="https://www.pexels.com/photo/33433785/">Матча-латте</a>, <a href="https://www.pexels.com/photo/8892364/">Гранола с йогуртом</a>, <a href="https://www.pexels.com/photo/34793980/">Тост с авокадо и яйцом</a>, <a href="https://www.pexels.com/photo/28442293/">Круассан с ветчиной и сыром</a>, <a href="https://www.pexels.com/photo/19534470/">Ванильный чизкейк</a>, <a href="https://www.pexels.com/photo/6441836/">Шоколадный брауни</a>, <a href="https://www.pexels.com/photo/19352809/">Аффогато</a>, <a href="https://www.pexels.com/photo/a-cup-of-flat-white-15483143/">Флэт уайт</a>, <a href="https://www.pexels.com/photo/glass-with-fresh-raf-coffee-on-table-near-signboard-6895942/">Раф с ванилью</a>, <a href="https://www.pexels.com/photo/crop-faceless-woman-holding-cup-of-americano-near-potted-plant-7427338/">Американо</a>, <a href="https://www.pexels.com/photo/coffee-latte-in-a-glass-15023135/">Латте</a>, <a href="https://commons.wikimedia.org/wiki/File:Espresso_tonic.jpg">Эспрессо-тоник (Lajmmoore)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://www.pexels.com/photo/close-up-photo-of-a-cup-of-hot-cocoa-11894048/">Какао</a>, <a href="https://www.pexels.com/photo/person-pouring-liquid-in-a-glass-cup-with-sea-buckthorns-5662240/">Чай с облепихой</a>.</p></details>
+    </section>
+  </main>
+  <footer class="wrap">«Ровно восемь» · Демо для портфолио. Фотографии для примера — <a href="https://www.pexels.com/photo/close-up-photo-of-iced-latte-7487389/">холодный латте</a>, <a href="https://www.pexels.com/photo/wooden-counter-in-the-coffee-shop-8583123/">стойка</a>, <a href="https://www.pexels.com/photo/interior-of-stylish-cafe-with-wooden-counter-and-stools-placed-near-window-4913351/">зал</a>, <a href="https://www.pexels.com/photo/croissants-with-egg-on-a-tray-19688912/">завтрак</a>, <a href="https://www.pexels.com/photo/freshly-baked-croissants-on-tray-30528624/">выпечка</a>, <a href="https://www.pexels.com/photo/coffee-beans-falling-from-the-man-s-hand-10803289/">зёрна</a>, <a href="https://www.pexels.com/photo/close-up-of-espresso-pouring-from-the-machine-into-the-cup-13737057/">эспрессо</a>, <a href="https://unsplash.com/photos/a-cappuccino-on-a-saucer-on-a-black-table-EFw-bvcGdQI">капучино</a>.</footer>
+  <script src="coffee-menu.js"></script>
+</body>
+</html>

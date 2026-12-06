@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ровно восемь — демонстрационный сайт городской кофейни.">
+<title>Главная — Ровно восемь</title>
+<link rel="stylesheet" href="coffee.css">
+</head>
+<body>
+  <header class="header-shell">
+    <div class="bar wrap">
+      <a class="brand" href="index.html" aria-current="page">Ровно восемь</a>
+      <nav aria-label="Разделы сайта"><a href="coffee-menu.html">Меню</a><a href="coffee-breakfast.html">Завтраки</a><a href="coffee-about.html">О кофейне</a><a href="coffee-visit.html">Как найти</a></nav>
+      <span class="hours">Ежедневно · 08:00–20:00</span>
+    </div>
+  </header>
+  <main>
+    <section class="coffee-hero" aria-labelledby="home-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1 id="home-title">Кофе с восьми.</h1>
+          <p>Кофейня в Екатеринбурге. Фильтр, тёплые круассаны и завтраки до 14:00.</p>
+          <div class="hero-actions">
+            <a class="button" href="coffee-menu.html">Открыть меню</a>
+            <a class="hero-secondary" href="#coffee">От зерна до чашки</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="interior.jpg" alt="Деревянная стойка городской кофейни" fetchpriority="high">
+          <figcaption>Ежедневно <span>08:00–20:00</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="catalog wrap" aria-labelledby="title">
+      <div class="catalog-head">
+        <h2 id="title">Выбери к кофе</h2>
+        <p>Кофейня в Екатеринбурге · Завтраки до 14:00</p>
+      </div>
+      <div class="catalog-grid">
+        <a class="category" href="coffee-breakfast.html#breakfast-menu"><img src="breakfast.jpg" alt="" fetchpriority="high"><div><strong>Завтраки</strong><span>5 блюд</span></div></a>
+        <a class="category" href="coffee-menu.html#coffee-menu"><img src="cappuccino.jpg" alt=""><div><strong>Кофе</strong><span>7 напитков</span></div></a>
+        <a class="category" href="coffee-menu.html#pastry-menu"><img src="pastries.jpg" alt=""><div><strong>Выпечка</strong><span>5 позиций</span></div></a>
+        <a class="category" href="coffee-menu.html#drinks-menu"><img src="iced-latte.jpg" alt=""><div><strong>Другие напитки</strong><span>6 напитков</span></div></a>
+      </div>
+    </section>
+    <section class="picks wrap" aria-labelledby="picks-title">
+      <h2 id="picks-title">Что попробовать</h2>
+      <div class="picks-grid">
+        <figure class="pick"><img src="breakfast.jpg" alt="Круассаны с яйцом на подносе" loading="lazy"><figcaption>Круассан с яйцом и сыром <span>390 ₽</span></figcaption></figure>
+        <figure class="pick"><img src="cappuccino.jpg" alt="Капучино в белой чашке" loading="lazy"><figcaption>Капучино <span>240 ₽</span></figcaption></figure>
+        <figure class="pick"><img src="pastries.jpg" alt="Свежие круассаны на противне" loading="lazy"><figcaption>Круассан с маслом <span>190 ₽</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="process" id="coffee" aria-labelledby="process-title">
+      <div class="wrap">
+        <h2 id="process-title">От зерна до чашки</h2>
+        <div class="sequence">
+          <div class="stage">
+            <figure class="frame">
+              <img src="beans.jpg" alt="Обжаренные кофейные зёрна сыплются из ладони">
+              <figcaption><strong>Зерно</strong><span>Засыпаем зёрна в кофемолку.</span></figcaption>
+            </figure>
+            <figure class="frame">
+              <img src="espresso.jpg" alt="Эспрессо льётся из кофемашины в чашку">
+              <figcaption><strong>Эспрессо</strong><span>Проливаем порцию прямо в чашку.</span></figcaption>
+            </figure>
+            <figure class="frame">
+              <img src="cappuccino.jpg" alt="Готовый капучино с рисунком на молочной пене">
+              <figcaption><strong>Капучино</strong><span>Добавляем вспененное молоко.</span></figcaption>
+            </figure>
+            <div class="sequence-meter" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about" aria-labelledby="home-about-title">
+      <div class="wrap feature">
+        <div>
+          <h2 id="home-about-title">Место у окна</h2>
+          <p>Зайди за фильтром и круассаном по дороге или останься позавтракать.</p>
+          <a class="button" href="coffee-about.html">О кофейне</a>
+        </div>
+        <figure><img src="window.jpg" alt="Высокие стулья у окна кофейни" loading="lazy"></figure>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">«Ровно восемь» · Демо для портфолио. Фотографии для примера — <a href="https://www.pexels.com/photo/close-up-photo-of-iced-latte-7487389/">холодный латте</a>, <a href="https://www.pexels.com/photo/wooden-counter-in-the-coffee-shop-8583123/">стойка</a>, <a href="https://www.pexels.com/photo/interior-of-stylish-cafe-with-wooden-counter-and-stools-placed-near-window-4913351/">зал</a>, <a href="https://www.pexels.com/photo/croissants-with-egg-on-a-tray-19688912/">завтрак</a>, <a href="https://www.pexels.com/photo/freshly-baked-croissants-on-tray-30528624/">выпечка</a>, <a href="https://www.pexels.com/photo/coffee-beans-falling-from-the-man-s-hand-10803289/">зёрна</a>, <a href="https://www.pexels.com/photo/close-up-of-espresso-pouring-from-the-machine-into-the-cup-13737057/">эспрессо</a>, <a href="https://unsplash.com/photos/a-cappuccino-on-a-saucer-on-a-black-table-EFw-bvcGdQI">капучино</a>.</footer>
+  <script src="coffee-motion.js"></script>
+</body>
+</html>
