@@ -81,6 +81,55 @@
     @media (prefers-reduced-motion: reduce) {
       .coffee-track { transition: none; }
     }
+    .hero:has(.hero-lab) { padding-block: clamp(2.5rem, 7vw, 6rem); }
+    .hero-layout { display: grid; align-items: center; gap: clamp(2rem, 5vw, 4rem); }
+    .hero-lab { min-width: 0; }
+    .lab-label { margin: 0 0 .85rem !important; color: #e6d6ff !important; font-size: .9rem !important; }
+    .lab-window {
+      overflow: hidden;
+      border: 1px solid #ffffff3b;
+      border-radius: 1.1rem;
+      background: #171323;
+      box-shadow: 0 1.4rem 4rem #0d081666;
+    }
+    .lab-bar { display: flex; align-items: center; gap: .85rem; min-height: 2.4rem; padding: 0 .8rem; color: #ded3ef; font-size: .76rem; }
+    .lab-dots { width: .38rem; height: .38rem; margin-right: .9rem; border-radius: 50%; background: #f2b9ba; box-shadow: .48rem 0 #f6d69d, .96rem 0 #b5dfcd; }
+    .lab-demo {
+      position: relative; isolation: isolate; overflow: hidden;
+      display: grid; align-content: center; justify-items: start; gap: .7rem;
+      min-height: 15.5rem; padding: clamp(1.1rem, 3vw, 2rem);
+      background: var(--demo-bg); color: var(--demo-ink);
+      animation: lab-reveal 500ms ease both;
+    }
+    .lab-demo[hidden], .lab-switch[hidden] { display: none; }
+    .lab-demo::after {
+      content: ""; position: absolute; z-index: -1; right: -9%; top: -25%;
+      width: 65%; aspect-ratio: 1; border-radius: var(--demo-shape);
+      background: var(--demo-art); transform: rotate(-24deg);
+    }
+    .lab-coffee { --demo-bg: #f6e2c5; --demo-ink: #3c231a; --demo-shape: 50%; --demo-art: radial-gradient(circle at 54% 46%, #31160e 0 26%, #ac6f42 27% 32%, #fff2d7 33% 48%, #c68052 49% 53%, transparent 54%); }
+    .lab-auto { --demo-bg: #142a36; --demo-ink: #f1fffb; --demo-shape: 24%; --demo-art: repeating-linear-gradient(120deg, #70e7c2 0 1px, #27756d 2px 6px, #224858 7px 17px); }
+    .lab-shop { --demo-bg: #ede3ff; --demo-ink: #302047; --demo-shape: 1.4rem; --demo-art: repeating-linear-gradient(45deg, #8b62c4 0 1rem, #ad89e3 1rem 2rem, #cdaaf4 2rem 3rem); }
+    .lab-auto::after, .lab-shop::after { opacity: .35; mask-image: linear-gradient(90deg, transparent, #000 65%); }
+    .lab-demo p { max-width: 15ch; margin: 0; color: inherit; font-size: clamp(1.75rem, 4vw, 3.2rem); font-weight: 750; line-height: 1; letter-spacing: -.06em; }
+    .lab-kind { font-size: .8rem; font-weight: 650; }
+    .lab-demo-action { padding: .45rem .7rem; border: 1px solid currentColor; border-radius: .4rem; font-size: .78rem; }
+    .lab-switch { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+    .lab-switch button {
+      min-height: 2.75rem; padding: .45rem .75rem; border: 1px solid #ffffff38;
+      border-radius: .55rem; background: #231b33; color: #f6f0ff; font: inherit; font-size: .85rem; cursor: pointer;
+    }
+    .lab-switch button:is(:hover, [aria-pressed="true"]) { background: #e6d6ff; color: #201537; }
+    .lab-switch button:focus-visible { outline: 3px solid #e0ccff; outline-offset: 3px; }
+    @keyframes lab-reveal {
+      from { opacity: .15; transform: translateX(.6rem); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @media (min-width: 53rem) {
+      .hero-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+      .hero-layout h1 { font-size: clamp(4rem, 7.2vw, 7rem); }
+    }
+    @media (prefers-reduced-motion: reduce) { .lab-demo { animation: none; } }
   </style>
 </head>
 <body>
@@ -93,12 +142,40 @@
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-content">
-        <h1 id="hero-title">Максим <em>Масло</em></h1>
-        <p>Привет! Я делаю сайты. Здесь можно посмотреть мои работы.</p>
-        <div class="hero-actions">
-          <a class="button" href="#projects">Смотреть работы</a>
-          <a class="button button-outline" href="https://t.me/shwrm9">Написать в Telegram</a>
+      <div class="wrap hero-content hero-layout">
+        <div>
+          <h1 id="hero-title">Максим <em>Масло</em></h1>
+          <p>Привет! Я делаю сайты. Здесь можно посмотреть мои работы.</p>
+          <div class="hero-actions">
+            <a class="button" href="#projects">Смотреть работы</a>
+            <a class="button button-outline" href="https://t.me/shwrm9">Написать в Telegram</a>
+          </div>
+        </div>
+        <div class="hero-lab" data-hero-demo>
+          <p class="lab-label">Как может выглядеть ваш сайт</p>
+          <div class="lab-window" id="lab-window" aria-live="polite">
+            <div class="lab-bar" aria-hidden="true"><span class="lab-dots"></span>Пример первого экрана</div>
+            <div class="lab-demo lab-coffee" data-demo="coffee">
+              <span class="lab-kind">Кофейня</span>
+              <p>Утро начинается с кофе</p>
+              <span class="lab-demo-action">Посмотреть меню</span>
+            </div>
+            <div class="lab-demo lab-auto" data-demo="auto" hidden>
+              <span class="lab-kind">Студия детейлинга</span>
+              <p>Блеск до мелочей</p>
+              <span class="lab-demo-action">Оценка по фото</span>
+            </div>
+            <div class="lab-demo lab-shop" data-demo="shop" hidden>
+              <span class="lab-kind">Магазин подарков</span>
+              <p>Маленькие поводы для радости</p>
+              <span class="lab-demo-action">Выбрать подарок</span>
+            </div>
+          </div>
+          <div class="lab-switch" role="group" aria-label="Примеры сайтов" hidden>
+            <button type="button" data-show-demo="coffee" aria-pressed="true" aria-controls="lab-window">Кофейня</button>
+            <button type="button" data-show-demo="auto" aria-pressed="false" aria-controls="lab-window">Детейлинг</button>
+            <button type="button" data-show-demo="shop" aria-pressed="false" aria-controls="lab-window">Магазин</button>
+          </div>
         </div>
       </div>
     </section>
@@ -141,6 +218,25 @@
     </section>
   </main>
   <script>
+    const demoLab = document.querySelector('[data-hero-demo]');
+    const demoSwitch = demoLab.querySelector('.lab-switch');
+    const demoButtons = demoSwitch.querySelectorAll('button');
+    const demoPanels = demoLab.querySelectorAll('[data-demo]');
+
+    demoSwitch.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-show-demo]');
+      if (!button || button.getAttribute('aria-pressed') === 'true') return;
+
+      const selectedDemo = button.dataset.showDemo;
+      demoButtons.forEach((item) => {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
+      demoPanels.forEach((panel) => {
+        panel.hidden = panel.dataset.demo !== selectedDemo;
+      });
+    });
+    demoSwitch.hidden = false;
+
     const coffeePreview = document.getElementById('coffee-preview-toggle');
 
     coffeePreview.addEventListener('pointerenter', (event) => {
