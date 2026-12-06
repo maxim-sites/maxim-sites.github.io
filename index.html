@@ -1,7 +1,27 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Максим — сайты для бизнеса</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#172520;font:17px/1.6 system-ui,sans-serif}main,nav{width:min(1080px,92%);margin:auto}nav{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ccc}a{color:inherit}header{padding:clamp(60px,10vw,145px) 0 75px}h1,h2,h3{line-height:1.04;letter-spacing:-.04em}h1{font-size:clamp(48px,9vw,116px);margin:0;max-width:950px}h2{font-size:clamp(34px,6vw,65px);margin:0 0 24px}h3{font-size:32px;margin:12px 0}header p{max-width:530px;font-size:21px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}article{padding:clamp(22px,4vw,48px);border-radius:24px;background:#d9e7a9}article+article{background:#e8cbb1}small{font-weight:bold;text-transform:uppercase;letter-spacing:.1em}details{border-top:1px solid #17252055;padding-top:16px;margin-top:24px}summary{cursor:pointer;font-weight:bold}label{display:block;margin:10px 0}input,select{font:inherit;width:100%;padding:8px;border:1px solid #536459;background:#fff;border-radius:6px}output{display:block;font-weight:bold;margin:12px 0}footer{margin-top:76px;border-top:1px solid #ccc;padding:30px 0 50px}</style></head>
-<body><nav><strong>Максим</strong><a href="#works">Работы</a></nav><main><header><h1>Сайты для малого бизнеса</h1><p>Делаю сайты, где клиент может посмотреть работы, узнать цену и оставить заявку.</p><a href="#works">Посмотреть работы ↓</a></header><section id="works"><h2>Работы</h2><div class="grid">
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#172520;font:17px/1.6 system-ui,sans-serif}main,nav{width:min(1080px,92%);margin:auto}nav{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ccc}a{color:inherit}header{padding:clamp(60px,10vw,145px) 0 75px}h1,h2,h3{line-height:1.04;letter-spacing:-.04em}h1{font-size:clamp(48px,9vw,116px);margin:0;max-width:950px}h2{font-size:clamp(34px,6vw,65px);margin:0 0 24px}h3{font-size:32px;margin:12px 0}header p{max-width:530px;font-size:21px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}article{padding:clamp(22px,4vw,48px);border-radius:24px;background:#d9e7a9}article+article{background:#e8cbb1}small{font-weight:bold;text-transform:uppercase;letter-spacing:.1em}details{border-top:1px solid #17252055;padding-top:16px;margin-top:24px}summary{cursor:pointer;font-weight:bold}label{display:block;margin:10px 0}input,select{font:inherit;width:100%;padding:8px;border:1px solid #536459;background:#fff;border-radius:6px}output{display:block;font-weight:bold;margin:12px 0}footer{margin-top:76px;border-top:1px solid #ccc;padding:30px 0 50px}
+.featured{display:grid;grid-template-columns:1.35fr 1fr;overflow:hidden;border-radius:20px;margin-bottom:32px;background:#231b16;color:#fff4e5}
+.featured img{display:block;width:100%;height:100%;min-height:290px;object-fit:cover}
+.featured-copy{padding:clamp(24px,5vw,58px);align-self:center}
+.featured h3{font-size:clamp(2rem,4vw,3.8rem);margin:.3em 0}
+.featured p{margin:0 0 22px;color:#edddca}
+.featured small{color:#ffba68}
+.featured-link{display:inline-block;background:#ffba68;color:#231b16;border-radius:7px;padding:12px 19px;font-weight:750;text-decoration:none}
+.featured-link:hover{background:#ffcf95}
+@media(max-width:680px){.featured{grid-template-columns:1fr}.featured img{min-height:0;aspect-ratio:16/10}}
+</style></head>
+<body><nav><strong>Максим</strong><a href="#works">Работы</a></nav><main><header><h1>Сайты для малого бизнеса</h1><p>Делаю сайты, где клиент может посмотреть работы, узнать цену и оставить заявку.</p><a href="#works">Посмотреть работы ↓</a></header><section id="works"><h2>Работы</h2>
+<div class="featured">
+  <img src="coffee/interior.jpg" alt="Интерьер кофейни с барной стойкой" width="1200" height="900">
+  <div class="featured-copy">
+    <small>Демо-проект</small>
+    <h3>Кофейня «Ровно восемь»</h3>
+    <p>Пять страниц, меню из 26 позиций с поиском и фотосцена о приготовлении кофе.</p>
+    <a class="featured-link" href="coffee/index.html">Открыть сайт кофейни</a>
+  </div>
+</div>
+<div class="grid">
 <article><small>Демо-проект</small><h3>Прокат инструмента</h3><p>Клиент выбирает инструмент и сразу видит стоимость аренды.</p><details><summary>Открыть демо</summary><form id="rent"><label>Инструмент<select name="tool"><option value="700">Перфоратор · 700 ₽/сутки</option><option value="950">Шлифмашина · 950 ₽/сутки</option><option value="1300">Бетономешалка · 1 300 ₽/сутки</option></select></label><label>Дней аренды<input name="days" type="number" min="1" max="30" value="1" required></label><output>700 ₽ за аренду</output></form></details></article>
 <article><small>Демо-проект</small><h3>Мебельная мастерская</h3><p>Клиент выбирает тип мебели и собирает данные для расчёта.</p><details><summary>Открыть демо</summary><form id="furniture"><label>Тип проекта<select name="project"><option>Кухня</option><option>Шкаф</option><option>Гардеробная</option></select></label><label>Ширина в сантиметрах<input name="width" type="number" min="30" max="1500" value="240" required></label><output>Кухня · ширина 240 см</output></form></details></article></div></section><footer><a href="https://github.com/converterfile">Мой профиль на GitHub</a></footer></main>
 <script>
