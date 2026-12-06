@@ -1,0 +1,177 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #10101b;
+  color: #f7f5ff;
+  --muted: #c1bdd3;
+  --line: #ffffff24;
+  --accent: #d3bbff;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #e0ccff; outline-offset: 5px; }
+
+.wrap {
+  width: min(72rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 4.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header a { text-decoration: none; }
+.site-header nav a { color: var(--muted); }
+.site-header nav a:hover { color: white; }
+.brand { font-weight: 700; }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(5rem, 11vw, 9.5rem);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -10% -10% 0;
+  background:
+    radial-gradient(ellipse at 68% 28%, #6541bd88, transparent 53%),
+    radial-gradient(ellipse at 91% 43%, #2f56ba73, transparent 48%),
+    radial-gradient(ellipse at 43% 0%, #41266a70, transparent 55%);
+  animation: glow 14s ease-in-out infinite alternate;
+}
+
+.hero-content { animation: enter 750ms ease-out both; }
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(3rem, 10vw, 8.5rem);
+  font-weight: 750;
+  line-height: .99;
+  letter-spacing: -.075em;
+}
+
+.hero em {
+  color: var(--accent);
+  font-style: normal;
+  background: linear-gradient(110deg, #f3d9ff, #d5b6ff 55%, #aebeff);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  margin: 1.4rem 0 1.85rem;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+
+.button, .project-action {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  min-height: 2.85rem;
+  padding: .65rem 1rem;
+  border-radius: .65rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.button { background: #e6d6ff; color: #201537; }
+.button:hover { background: #f7efff; }
+.button-outline { border: 1px solid var(--line); background: transparent; color: #f7f5ff; }
+.button-outline:hover { background: #ffffff14; }
+
+.projects {
+  padding-block: 1.5rem clamp(4rem, 9vw, 7rem);
+  scroll-margin-top: 1rem;
+}
+
+.projects h2 {
+  margin: 0 0 1.4rem;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  letter-spacing: -.055em;
+}
+
+.project-list { display: grid; gap: 1.5rem; }
+.project-link {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: #191727;
+  text-decoration: none;
+  transition: border-color 250ms ease, background-color 250ms ease;
+}
+
+.project-link:hover, .project-link:focus-visible {
+  border-color: #b893f0;
+  background: #221d34;
+}
+
+.project-cover { overflow: hidden; aspect-ratio: 16 / 10; }
+.project-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.project-link:hover img { transform: scale(1.045); }
+.project-details { align-self: center; padding: clamp(1.35rem, 4vw, 3.5rem); }
+.project-details h3 {
+  margin: .45rem 0 .65rem;
+  font-size: clamp(1.85rem, 4vw, 3.1rem);
+  line-height: 1.05;
+  letter-spacing: -.055em;
+}
+
+.project-details p { margin: 0; color: var(--muted); line-height: 1.55; }
+.project-details .project-type { color: var(--accent); }
+.project-action { margin-top: 1.35rem; border: 1px solid var(--line); }
+.project-link:hover .project-action { background: #ffffff14; }
+
+@keyframes enter {
+  from { opacity: 0; transform: translateY(1rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+  from { transform: scale(1); }
+  to { transform: translate(-3%, 2%) scale(1.12); }
+}
+
+@supports (animation-timeline: view()) {
+  .project {
+    animation: enter linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 45%;
+  }
+}
+
+@media (max-width: 46rem) {
+  .project-link { grid-template-columns: 1fr; }
+  .project-cover { aspect-ratio: 16 / 9; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .project-link:hover img { transform: none; }
+}
