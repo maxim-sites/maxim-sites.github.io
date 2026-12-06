@@ -1,3 +1,36 @@
 # Ровно восемь
 
-Демонстрационный сайт вымышленной кофейни. Меню, цены и адрес приведены для примера. Источники фотографий указаны на страницах сайта.
+Концепт сайта кофейни для портфолио.
+
+## Источники фотографий
+
+- [холодный латте](https://www.pexels.com/photo/close-up-photo-of-iced-latte-7487389/)
+- [стойка](https://www.pexels.com/photo/wooden-counter-in-the-coffee-shop-8583123/)
+- [зал](https://www.pexels.com/photo/interior-of-stylish-cafe-with-wooden-counter-and-stools-placed-near-window-4913351/)
+- [завтрак](https://www.pexels.com/photo/croissants-with-egg-on-a-tray-19688912/)
+- [выпечка](https://www.pexels.com/photo/freshly-baked-croissants-on-tray-30528624/)
+- [зёрна](https://www.pexels.com/photo/coffee-beans-falling-from-the-man-s-hand-10803289/)
+- [эспрессо](https://www.pexels.com/photo/close-up-of-espresso-pouring-from-the-machine-into-the-cup-13737057/)
+- [капучино](https://unsplash.com/photos/a-cappuccino-on-a-saucer-on-a-black-table-EFw-bvcGdQI)
+- [Фильтр-кофе](https://www.pexels.com/photo/12821519/)
+- [Лимонад с лимоном и мятой](https://www.pexels.com/photo/25409639/)
+- [Сырники](https://www.pexels.com/photo/10254479/)
+- [Овсянка с печёным яблоком](https://www.pexels.com/photo/4382900/)
+- [Круассан с миндалём](https://www.pexels.com/photo/5726600/)
+- [Булочка с корицей](https://www.pexels.com/photo/19441252/)
+- [Шоколадное печенье](https://www.pexels.com/photo/38931533/)
+- [Матча-латте](https://www.pexels.com/photo/33433785/)
+- [Гранола с йогуртом](https://www.pexels.com/photo/8892364/)
+- [Тост с авокадо и яйцом](https://www.pexels.com/photo/34793980/)
+- [Круассан с ветчиной и сыром](https://www.pexels.com/photo/28442293/)
+- [Ванильный чизкейк](https://www.pexels.com/photo/19534470/)
+- [Шоколадный брауни](https://www.pexels.com/photo/6441836/)
+- [Аффогато](https://www.pexels.com/photo/19352809/)
+- [Флэт уайт](https://www.pexels.com/photo/a-cup-of-flat-white-15483143/)
+- [Раф с ванилью](https://www.pexels.com/photo/glass-with-fresh-raf-coffee-on-table-near-signboard-6895942/)
+- [Американо](https://www.pexels.com/photo/crop-faceless-woman-holding-cup-of-americano-near-potted-plant-7427338/)
+- [Латте](https://www.pexels.com/photo/coffee-latte-in-a-glass-15023135/)
+- [Эспрессо-тоник (Lajmmoore)](https://commons.wikimedia.org/wiki/File:Espresso_tonic.jpg)
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Какао](https://www.pexels.com/photo/close-up-photo-of-a-cup-of-hot-cocoa-11894048/)
+- [Чай с облепихой](https://www.pexels.com/photo/person-pouring-liquid-in-a-glass-cup-with-sea-buckthorns-5662240/)
