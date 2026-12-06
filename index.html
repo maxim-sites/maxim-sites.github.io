@@ -7,6 +7,81 @@
   <meta name="theme-color" content="#10101b">
   <title>Максим Масло — Портфолио</title>
   <link rel="stylesheet" href="portfolio.css">
+  <style>
+    .coffee-project { overflow: visible; }
+    .coffee-project:focus-within { border-color: #b893f0; }
+    .coffee-cover {
+      display: grid;
+      min-height: 23rem;
+      place-items: center;
+      padding: 1.5rem;
+      border-radius: 1.2rem;
+      background: radial-gradient(ellipse at 50% 35%, #705292, #211831 75%);
+    }
+    .coffee-preview {
+      display: grid;
+      justify-items: center;
+      gap: .8rem;
+      width: min(100%, 14rem);
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #f7f5ff;
+      font: inherit;
+      cursor: pointer;
+    }
+    .coffee-preview:focus-visible, .coffee-project .project-action:focus-visible {
+      outline: 3px solid #e0ccff;
+      outline-offset: 5px;
+    }
+    .coffee-phone {
+      width: 100%;
+      padding: .38rem;
+      border: 1px solid #ffffff55;
+      border-radius: 1.5rem;
+      background: #17121e;
+      box-shadow: 0 1rem 2rem #10091b96;
+    }
+    .coffee-screen {
+      display: block;
+      overflow: hidden;
+      height: 17rem;
+      border-radius: 1.1rem;
+      background: #f6ede0;
+      color: #362317;
+      text-align: left;
+    }
+    .coffee-track {
+      display: block;
+      transition: transform 650ms cubic-bezier(.22, 1, .36, 1);
+    }
+    .coffee-preview:is(.is-hovered, [aria-pressed="true"]) .coffee-track {
+      transform: translateY(-50%);
+    }
+    .coffee-panel { display: grid; align-content: start; height: 17rem; }
+    .coffee-panel img { width: 100%; height: 11rem; object-fit: cover; }
+    .coffee-panel strong { margin: 1rem 1rem .35rem; font-size: 1.35rem; line-height: 1; }
+    .coffee-panel small { margin-inline: 1rem; }
+    .coffee-menu-panel { gap: .55rem; padding: 1rem; }
+    .coffee-menu-panel strong { margin: 0 0 .45rem; }
+    .coffee-menu-row {
+      display: flex;
+      justify-content: space-between;
+      gap: .35rem;
+      padding-block: .6rem;
+      border-bottom: 1px solid #a48a7255;
+      font-size: .83rem;
+    }
+    .coffee-menu-row span:last-child { white-space: nowrap; }
+    .coffee-preview-label { font-size: .9rem; }
+    .coffee-project .project-action { text-decoration: none; }
+    @media (max-width: 46rem) {
+      .coffee-cover { min-height: 21rem; padding: 1.25rem 1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .coffee-track { transition: none; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header wrap">
@@ -31,21 +106,56 @@
     <section class="projects wrap" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Проекты</h2>
       <div class="project-list">
-        <article class="project">
-          <a class="project-link" href="coffee/index.html" aria-labelledby="coffee-title">
-            <div class="project-cover">
-              <img src="coffee/interior.jpg" alt="Деревянная стойка и тёплый свет в кофейне">
-            </div>
-            <div class="project-details">
-              <p class="project-type">Сайт кофейни</p>
-              <h3 id="coffee-title">Ровно восемь</h3>
-              <p>Сайт городской кофейни в Екатеринбурге с меню, завтраками и информацией для гостей.</p>
-              <span class="project-action">Открыть сайт</span>
-            </div>
-          </a>
+        <article class="project project-link coffee-project" aria-labelledby="coffee-title">
+          <div class="coffee-cover">
+            <button type="button" class="coffee-preview" id="coffee-preview-toggle" aria-pressed="false">
+              <span class="coffee-phone" aria-hidden="true">
+                <span class="coffee-screen">
+                  <span class="coffee-track">
+                    <span class="coffee-panel">
+                      <img src="coffee/interior.jpg" alt="" width="224" height="176" loading="lazy">
+                      <strong>Ровно восемь</strong>
+                      <small>Кофе и завтраки в Екатеринбурге</small>
+                    </span>
+                    <span class="coffee-panel coffee-menu-panel">
+                      <strong>Меню</strong>
+                      <span class="coffee-menu-row"><span>Двойной эспрессо</span><span>160 ₽</span></span>
+                      <span class="coffee-menu-row"><span>Латте</span><span>270 ₽</span></span>
+                      <span class="coffee-menu-row"><span>Сырники</span><span>370 ₽</span></span>
+                      <span class="coffee-menu-row"><span>Круассан с миндалём</span><span>260 ₽</span></span>
+                    </span>
+                  </span>
+                </span>
+              </span>
+              <span class="coffee-preview-label">Предпросмотр меню</span>
+            </button>
+          </div>
+          <div class="project-details">
+            <p class="project-type">Сайт кофейни</p>
+            <h3 id="coffee-title">Ровно восемь</h3>
+            <p>Сайт городской кофейни в Екатеринбурге с меню, завтраками и информацией для гостей.</p>
+            <a class="project-action" href="coffee/index.html">Открыть сайт</a>
+          </div>
         </article>
       </div>
     </section>
   </main>
+  <script>
+    const coffeePreview = document.getElementById('coffee-preview-toggle');
+
+    coffeePreview.addEventListener('pointerenter', (event) => {
+      if (event.pointerType === 'mouse') coffeePreview.classList.add('is-hovered');
+    });
+
+    coffeePreview.addEventListener('pointerleave', () => {
+      coffeePreview.classList.remove('is-hovered');
+    });
+
+    coffeePreview.addEventListener('click', () => {
+      const wasPressed = coffeePreview.getAttribute('aria-pressed') === 'true';
+      coffeePreview.classList.remove('is-hovered');
+      coffeePreview.setAttribute('aria-pressed', String(!wasPressed));
+    });
+  </script>
 </body>
 </html>
